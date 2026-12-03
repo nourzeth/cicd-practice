@@ -2,19 +2,22 @@ name: Mening ikkinchi yaml faylim.
 
 on:
   push:
-    branches:
-      - main
+    branches: [ "main" ]
 
 jobs:
   test-job:
-      name: deploy to staging
       runs-on: ubuntu_latest
     
       steps:
       - uses: actions/checkout@v4
 
-      - name: hozirgi sana, papka manzili, fayllar ro'yxati.
-        run: |
+      - name: Hozirgi sana
+        run:
           date
+      - name: Joriy ischi papka.
+        run: 
           pwd
+      
+      - name: Fayllar ruyxati
+        run:
           ls
